@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Rafi Ahmed – Web Developer Portfolio</title>
+<meta name="description" content="Rafi Ahmed's portfolio: education, skills, certifications and work experience.">
+<meta name="keywords" content="web developer, portfolio, HTML, CSS, JavaScript, Bootstrap, freelance">
+<meta name="author" content="Rafi Ahmed">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Rafi Ahmed</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="page-title"><div class="container"><h1>Portfolio</h1></div></header>
+
+<section class="section"><div class="container"><h2>Personal Information</h2>
+  <table class="table table-striped"><tbody>
+    <tr><th>Name</th><td>Rafi Ahmed</td></tr><tr><th>Profession</th><td>Web Developer</td></tr>
+    <tr><th>Location</th><td>Dhaka, Bangladesh</td></tr><tr><th>Email</th><td>rafi@example.com</td></tr>
+  </tbody></table>
+</div></section>
+
+<section class="section bg-soft"><div class="container"><h2>Education</h2>
+  <ul class="list-group">
+    <li class="list-group-item"><b>Diploma in Computer Technology</b> – Polytechnic Institute, 2022–2026</li>
+    <li class="list-group-item"><b>SSC (Science)</b> – Dhaka High School, 2021</li>
+  </ul>
+</div></section>
+
+<section class="section"><div class="container"><h2>Special Skills</h2>
+  <span class="badge text-bg-primary m-1 p-2">HTML</span><span class="badge text-bg-primary m-1 p-2">CSS</span>
+  <span class="badge text-bg-primary m-1 p-2">Bootstrap</span><span class="badge text-bg-primary m-1 p-2">Tailwind</span>
+  <span class="badge text-bg-primary m-1 p-2">JavaScript</span><span class="badge text-bg-primary m-1 p-2">Git</span>
+</div></section>
+
+<section class="section bg-soft"><div class="container"><h2 class="mb-3">Training Certifications</h2><div class="row g-3">
+  <div class="col-md-4"><div class="card p-3 text-center"><h5>Web Design and Development</h5><button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#cert1">View</button></div></div>
+  <div class="col-md-4"><div class="card p-3 text-center"><h5>JavaScript Fundamentals</h5><button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#cert2">View</button></div></div>
+  <div class="col-md-4"><div class="card p-3 text-center"><h5>Freelancing Basics</h5><button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#cert3">View</button></div></div>
+</div></div></section>
+
+<div class="modal fade" id="cert1" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header"><h5 class="modal-title">Web Design and Development</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+  <div class="modal-body"><img src="images/cert1.svg" class="img-fluid" alt="Certificate 1"><p class="mt-2">NSDA, 360 hours, 2025.</p></div></div></div></div>
+<div class="modal fade" id="cert2" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header"><h5 class="modal-title">JavaScript Fundamentals</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+  <div class="modal-body"><img src="images/cert2.svg" class="img-fluid" alt="Certificate 2"><p class="mt-2">Online course, 2026.</p></div></div></div></div>
+<div class="modal fade" id="cert3" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header"><h5 class="modal-title">Freelancing Basics</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+  <div class="modal-body"><img src="images/cert3.svg" class="img-fluid" alt="Certificate 3"><p class="mt-2">Government training, 2025.</p></div></div></div></div>
+
+<section class="section"><div class="container"><h2>Working Experience</h2>
+  <ul class="list-group">
+    <li class="list-group-item"><b>Freelance Web Developer</b> – 2024 to now. Built 10+ client websites.</li>
+    <li class="list-group-item"><b>Intern, Pixel Studio</b> – 2025. Worked on landing pages and UI fixes.</li>
+  </ul>
+</div></section>
+<footer class="site-footer">
+  <div class="container d-md-flex justify-content-between text-center text-md-start">
+    <div>© Rafi Ahmed. Built with <a href="https://getbootstrap.com" target="_blank" rel="noopener">Bootstrap</a></div>
+    <div id="datetime"></div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
